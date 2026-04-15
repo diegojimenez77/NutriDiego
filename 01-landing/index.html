@@ -1,0 +1,636 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#1f7a3f" />
+    <title>NutriDiego — Nutrición y recetas saludables</title>
+    <meta
+      name="description"
+      content="NutriDiego te ayuda a comer mejor sin complicarte: planes de comidas, recetas saludables con macros, lista de la compra y seguimiento simple de hábitos."
+    />
+
+    <link rel="preload" href="./styles.css" as="style" />
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="icon" href="./assets/logo.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <a class="skip-link" href="#inicio">Saltar al contenido</a>
+
+    <header class="site-header" data-header>
+      <div class="container header-inner">
+        <a class="brand" href="#inicio" aria-label="NutriDiego — ir al inicio">
+          <img class="brand-mark" src="./assets/logo.svg" width="32" height="32" alt="" />
+          <span class="brand-name">NutriDiego</span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          data-nav-toggle
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
+          <span class="nav-toggle-lines" aria-hidden="true"></span>
+          <span class="sr-only" data-nav-toggle-label>Abrir menú</span>
+        </button>
+
+        <nav class="site-nav" id="site-nav" data-nav>
+          <a class="nav-link" href="#inicio" data-nav-link>Inicio</a>
+          <a class="nav-link" href="#funciones" data-nav-link>Funciones</a>
+          <a class="nav-link" href="#recetas" data-nav-link>Recetas</a>
+          <a class="nav-link" href="#planes" data-nav-link>Planes</a>
+          <a class="nav-link" href="#opiniones" data-nav-link>Opiniones</a>
+          <a class="nav-link" href="#faq" data-nav-link>FAQ</a>
+          <a class="nav-cta" href="#descarga" data-nav-link>Descargar</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero section" id="inicio" data-section>
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">Nutrición práctica • Recetas saludables • Hábitos sostenibles</p>
+            <h1>Come mejor sin complicarte.</h1>
+            <p class="lead">
+              NutriDiego te propone un plan semanal, te da recetas con macros y te genera la lista
+              de la compra. Todo en una app fácil, pensada para tu día a día.
+            </p>
+
+            <div class="cta-row">
+              <a class="btn btn-primary" href="#descarga">Descargar app</a>
+              <a class="btn btn-ghost" href="#funciones">Ver funciones</a>
+            </div>
+
+            <ul class="trust-row" aria-label="Puntos clave">
+              <li class="trust-item">
+                <strong>+450</strong>
+                <span>recetas saludables</span>
+              </li>
+              <li class="trust-item">
+                <strong>Planes</strong>
+                <span>según tu objetivo</span>
+              </li>
+              <li class="trust-item">
+                <strong>Lista</strong>
+                <span>de la compra inteligente</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="hero-media reveal" aria-label="Galería de imágenes de NutriDiego">
+            <div class="hero-carousel" data-carousel>
+              <div class="hero-carousel-track" data-carousel-track aria-live="polite">
+                <img
+                  class="hero-slide is-active"
+                  src="img/pexels-yaroslav-shuraev-8851930.jpg"
+                  width="2000"
+                  height="1200"
+                  alt="Comida saludable preparada en recipientes."
+                  loading="eager"
+                  decoding="async"
+                />
+                <img
+                  class="hero-slide"
+                  src="img/pexels-gustavo-fring-5622182.jpg"
+                  width="2000"
+                  height="1200"
+                  alt="Preparación de comida saludable en la cocina."
+                  loading="lazy"
+                  decoding="async"
+                />
+                <img
+                  class="hero-slide"
+                  src="img/pexels-caio-niceas-2148806704-36616789.jpg"
+                  width="2000"
+                  height="1200"
+                  alt="Ingredientes frescos para cocinar."
+                  loading="lazy"
+                  decoding="async"
+                />
+                <img
+                  class="hero-slide"
+                  src="img/pexels-dalia-al-refai-235376732-17131199.jpg"
+                  width="2000"
+                  height="1200"
+                  alt="Plato saludable con verduras."
+                  loading="lazy"
+                  decoding="async"
+                />
+                <img
+                  class="hero-slide"
+                  src="img/pexels-cottonbro-6811332.jpg"
+                  width="2000"
+                  height="1200"
+                  alt="Cocinando una receta saludable."
+                  loading="lazy"
+                  decoding="async"
+                />
+                <img
+                  class="hero-slide"
+                  src="img/pexels-olenkabohovyk-3794378.jpg"
+                  width="2000"
+                  height="1200"
+                  alt="Comida saludable lista para servir."
+                  loading="lazy"
+                  decoding="async"
+                />
+                <img
+                  class="hero-slide"
+                  src="img/pexels-didsss-9099656.jpg"
+                  width="2000"
+                  height="1200"
+                  alt="Ingredientes saludables y coloridos."
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="hero-carousel-overlay" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="funciones" data-section>
+        <div class="container">
+          <div class="section-head reveal">
+            <h2>Todo lo que necesitas para mantenerte saludable</h2>
+            <p>
+              Funciones pensadas para personas reales: poco tiempo, compras fáciles y resultados
+              medibles sin obsesionarte.
+            </p>
+          </div>
+
+          <div class="media-card reveal" aria-label="Imagen de ingredientes saludables">
+            <img
+              class="media-card-img"
+              src="img/pexels-gustavo-fring-5622182.jpg"
+              width="1600"
+              height="900"
+              alt="Preparación de comida saludable en la cocina."
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="media-card-body">
+              <h3 class="media-card-title">Come simple, come bien</h3>
+              <p class="media-card-text">
+                NutriDiego te ayuda a repetir lo que funciona: recetas con ingredientes comunes,
+                sustituciones y lista de la compra para no improvisar.
+              </p>
+              <a class="btn btn-ghost" href="#recetas">Ver recetas</a>
+            </div>
+          </div>
+
+          <div class="grid grid-3">
+            <article class="card reveal">
+              <img class="card-icon" src="./assets/icon-calendar.svg" width="40" height="40" alt="" />
+              <h3>Plan semanal inteligente</h3>
+              <p>
+                Define tu objetivo (perder grasa, ganar músculo o mantenimiento) y obtén un menú
+                semanal con porciones adaptadas.
+              </p>
+            </article>
+            <article class="card reveal">
+              <img class="card-icon" src="./assets/icon-macros.svg" width="40" height="40" alt="" />
+              <h3>Macros claros, sin líos</h3>
+              <p>
+                Proteína, carbohidratos y grasas de cada receta. Ajusta raciones y ve el impacto al
+                instante.
+              </p>
+            </article>
+            <article class="card reveal">
+              <img class="card-icon" src="./assets/icon-cart.svg" width="40" height="40" alt="" />
+              <h3>Lista de la compra</h3>
+              <p>
+                Genera una lista por categorías (fruta, verdura, proteína…) y marca lo que ya tienes
+                en casa.
+              </p>
+            </article>
+            <article class="card reveal">
+              <img class="card-icon" src="./assets/icon-scan.svg" width="40" height="40" alt="" />
+              <h3>Escáner de etiquetas</h3>
+              <p>
+                Escanea productos y recibe una explicación clara: calidad nutricional, ultraprocesados
+                y alternativas mejores.
+              </p>
+            </article>
+            <article class="card reveal">
+              <img class="card-icon" src="./assets/icon-water.svg" width="40" height="40" alt="" />
+              <h3>Hábitos sencillos</h3>
+              <p>
+                Seguimiento rápido de agua, pasos y peso. Tendencias semanales para entender tu progreso.
+              </p>
+            </article>
+            <article class="card reveal">
+              <img class="card-icon" src="./assets/icon-bell.svg" width="40" height="40" alt="" />
+              <h3>Recordatorios útiles</h3>
+              <p>
+                Notificaciones inteligentes: batch cooking, compra, hidratación y “hoy toca receta rápida”.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-soft" id="recetas" data-section>
+        <div class="container">
+          <div class="section-head reveal">
+            <h2>Recetas que encajan con tu rutina</h2>
+            <p>Ideas rápidas, ricas y equilibradas. Filtra por lo que te apetece hoy.</p>
+          </div>
+
+          <div class="chips reveal" role="list" aria-label="Filtros de recetas (visual)">
+            <span class="chip" role="listitem">Rápidas</span>
+            <span class="chip" role="listitem">Vegetarianas</span>
+            <span class="chip" role="listitem">Sin gluten</span>
+            <span class="chip" role="listitem">Alta proteína</span>
+            <span class="chip" role="listitem">Batch cooking</span>
+          </div>
+
+          <figure class="photo-banner reveal" aria-label="Foto de recetas saludables">
+            <img
+              src="img/pexels-yaroslav-shuraev-8851930.jpg"
+              width="2000"
+              height="1200"
+              alt="Comida saludable preparada en recipientes para la semana."
+              loading="lazy"
+              decoding="async"
+            />
+            <figcaption class="sr-only">
+              Fotografía de receta saludable (créditos en la carpeta img).
+            </figcaption>
+          </figure>
+
+          <div class="photo-grid reveal" aria-label="Galería de fotos de NutriDiego">
+            <figure class="photo-tile">
+              <img
+                src="img/pexels-caio-niceas-2148806704-36616789.jpg"
+                width="1600"
+                height="1200"
+                alt="Ingredientes frescos para cocinar saludable."
+                loading="lazy"
+                decoding="async"
+              />
+            </figure>
+            <figure class="photo-tile">
+              <img
+                src="img/pexels-dalia-al-refai-235376732-17131199.jpg"
+                width="1600"
+                height="1200"
+                alt="Plato saludable con verduras."
+                loading="lazy"
+                decoding="async"
+              />
+            </figure>
+            <figure class="photo-tile">
+              <img
+                src="img/ingredientes.jpg"
+                width="1600"
+                height="900"
+                alt="Ingredientes frescos sobre una tabla: aguacate, tomates, huevos y verduras."
+                loading="lazy"
+                decoding="async"
+              />
+            </figure>
+            <figure class="photo-tile">
+              <img
+                src="img/meal-prep.jpg"
+                width="2000"
+                height="1200"
+                alt="Recetas saludables preparadas en recipientes, con frutas y verduras."
+                loading="lazy"
+                decoding="async"
+              />
+            </figure>
+          </div>
+
+          <div class="grid grid-3">
+            <article class="recipe reveal">
+              <div class="recipe-top">
+                <h3>Bowl mediterráneo</h3>
+                <span class="badge">25 min</span>
+              </div>
+              <p class="recipe-meta">510 kcal • 38 g proteína</p>
+              <ul class="recipe-tags" aria-label="Etiquetas">
+                <li>Alta proteína</li>
+                <li>Fácil</li>
+              </ul>
+            </article>
+            <article class="recipe reveal">
+              <div class="recipe-top">
+                <h3>Tortilla de espinacas</h3>
+                <span class="badge">15 min</span>
+              </div>
+              <p class="recipe-meta">360 kcal • 28 g proteína</p>
+              <ul class="recipe-tags" aria-label="Etiquetas">
+                <li>Rápida</li>
+                <li>Vegetariana</li>
+              </ul>
+            </article>
+            <article class="recipe reveal">
+              <div class="recipe-top">
+                <h3>Pollo al horno cítrico</h3>
+                <span class="badge">35 min</span>
+              </div>
+              <p class="recipe-meta">440 kcal • 45 g proteína</p>
+              <ul class="recipe-tags" aria-label="Etiquetas">
+                <li>Batch cooking</li>
+                <li>Sin gluten</li>
+              </ul>
+            </article>
+            <article class="recipe reveal">
+              <div class="recipe-top">
+                <h3>Ensalada crujiente</h3>
+                <span class="badge">12 min</span>
+              </div>
+              <p class="recipe-meta">320 kcal • 18 g proteína</p>
+              <ul class="recipe-tags" aria-label="Etiquetas">
+                <li>Ligera</li>
+                <li>Rápida</li>
+              </ul>
+            </article>
+            <article class="recipe reveal">
+              <div class="recipe-top">
+                <h3>Salmón con verduras</h3>
+                <span class="badge">20 min</span>
+              </div>
+              <p class="recipe-meta">520 kcal • 36 g proteína</p>
+              <ul class="recipe-tags" aria-label="Etiquetas">
+                <li>Omega-3</li>
+                <li>Sin gluten</li>
+              </ul>
+            </article>
+            <article class="recipe reveal">
+              <div class="recipe-top">
+                <h3>Yogur power bowl</h3>
+                <span class="badge">8 min</span>
+              </div>
+              <p class="recipe-meta">290 kcal • 22 g proteína</p>
+              <ul class="recipe-tags" aria-label="Etiquetas">
+                <li>Desayuno</li>
+                <li>Alta proteína</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="planes" data-section>
+        <div class="container">
+          <div class="section-head reveal">
+            <h2>Planes para cada momento</h2>
+            <p>Empieza gratis y sube cuando lo necesites. Cancela cuando quieras.</p>
+          </div>
+
+          <div class="grid grid-3 pricing">
+            <article class="price-card reveal">
+              <h3>Gratis</h3>
+              <p class="price"><span class="price-num">0€</span><span class="price-period">/mes</span></p>
+              <ul class="list">
+                <li>Recetas básicas</li>
+                <li>Lista de la compra</li>
+                <li>Seguimiento de agua</li>
+              </ul>
+              <a class="btn btn-ghost w-full" href="#descarga">Probar</a>
+            </article>
+
+            <article class="price-card price-card-featured reveal" aria-label="Plan recomendado">
+              <div class="pill">Recomendado</div>
+              <h3>Pro</h3>
+              <p class="price">
+                <span class="price-num">5,99€</span><span class="price-period">/mes</span>
+              </p>
+              <ul class="list">
+                <li>Plan semanal inteligente</li>
+                <li>Macros y ajustes de raciones</li>
+                <li>Escáner de etiquetas</li>
+                <li>Recetas premium</li>
+              </ul>
+              <a class="btn btn-primary w-full" href="#descarga">Descargar</a>
+            </article>
+
+            <article class="price-card reveal">
+              <h3>Familia</h3>
+              <p class="price"><span class="price-num">9,99€</span><span class="price-period">/mes</span></p>
+              <ul class="list">
+                <li>Hasta 5 perfiles</li>
+                <li>Planes por persona</li>
+                <li>Lista de compra compartida</li>
+              </ul>
+              <a class="btn btn-ghost w-full" href="#descarga">Descargar</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-soft" id="opiniones" data-section>
+        <div class="container">
+          <div class="section-head reveal">
+            <h2>Lo que dicen quienes ya la usan</h2>
+            <p>Resultados realistas con un enfoque amable y sostenible.</p>
+          </div>
+
+          <div class="grid grid-3">
+            <figure class="quote reveal">
+              <blockquote>
+                “Por fin una app que no me abruma. El plan semanal y la lista de la compra me ahorran
+                muchísimo tiempo.”
+              </blockquote>
+              <figcaption>
+                <strong>Laura</strong>
+                <span>— 34 años • ⭐ 5/5</span>
+              </figcaption>
+            </figure>
+            <figure class="quote reveal">
+              <blockquote>
+                “El escáner de etiquetas me abrió los ojos. Ahora elijo mejor sin tener que leer 20
+                ingredientes.”
+              </blockquote>
+              <figcaption>
+                <strong>Iván</strong>
+                <span>— 29 años • ⭐ 5/5</span>
+              </figcaption>
+            </figure>
+            <figure class="quote reveal">
+              <blockquote>
+                “Me encanta ajustar raciones. Puedo comer lo que me gusta y mantenerme en mis macros
+                sin obsesionarme.”
+              </blockquote>
+              <figcaption>
+                <strong>Marta</strong>
+                <span>— 41 años • ⭐ 4,8/5</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="faq" data-section>
+        <div class="container">
+          <div class="section-head reveal">
+            <h2>Preguntas frecuentes</h2>
+            <p>Respuestas rápidas antes de descargar.</p>
+          </div>
+
+          <div class="faq" data-faq>
+            <div class="faq-item reveal">
+              <h3>
+                <button class="faq-q" type="button" aria-expanded="false">
+                  ¿NutriDiego sirve si no quiero “hacer dieta”?
+                </button>
+              </h3>
+              <div class="faq-a" hidden>
+                Sí. Está pensada para mejorar hábitos con objetivos realistas, sin restricciones extremas.
+              </div>
+            </div>
+            <div class="faq-item reveal">
+              <h3>
+                <button class="faq-q" type="button" aria-expanded="false">
+                  ¿Puedo adaptar recetas a alergias o preferencias?
+                </button>
+              </h3>
+              <div class="faq-a" hidden>
+                Puedes filtrar (sin gluten, vegetariano, etc.) y ver sustituciones recomendadas en cada receta.
+              </div>
+            </div>
+            <div class="faq-item reveal">
+              <h3>
+                <button class="faq-q" type="button" aria-expanded="false">
+                  ¿Necesito contar calorías todo el tiempo?
+                </button>
+              </h3>
+              <div class="faq-a" hidden>
+                No. Puedes usar el plan y el seguimiento de hábitos sin registrar cada comida.
+              </div>
+            </div>
+            <div class="faq-item reveal">
+              <h3>
+                <button class="faq-q" type="button" aria-expanded="false">
+                  ¿La lista de la compra se actualiza sola?
+                </button>
+              </h3>
+              <div class="faq-a" hidden>
+                Sí: al cambiar recetas o raciones, la lista se recalcula y se organiza por categorías.
+              </div>
+            </div>
+            <div class="faq-item reveal">
+              <h3>
+                <button class="faq-q" type="button" aria-expanded="false">
+                  ¿Puedo hacer batch cooking para varios días?
+                </button>
+              </h3>
+              <div class="faq-a" hidden>
+                Claro. Hay recetas preparables y el plan puede agrupar ingredientes repetidos para cocinar una vez.
+              </div>
+            </div>
+            <div class="faq-item reveal">
+              <h3>
+                <button class="faq-q" type="button" aria-expanded="false">
+                  ¿Qué pasa si ya entreno y quiero ganar músculo?
+                </button>
+              </h3>
+              <div class="faq-a" hidden>
+                Selecciona el objetivo “ganar músculo” y la app prioriza proteína, energía y distribución de comidas.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-cta" id="descarga" data-section>
+        <div class="container cta-box reveal">
+          <div class="cta-copy">
+            <h2>Descarga NutriDiego y empieza hoy</h2>
+            <p>
+              Planes, recetas y hábitos en un solo lugar. Diseñada para que comer mejor sea fácil,
+              no perfecto.
+            </p>
+            <div class="store-row" role="group" aria-label="Enlaces de descarga">
+              <a class="store-btn" href="#" aria-label="Descargar en App Store (placeholder)">
+                <span class="store-kicker">Descargar en</span>
+                <span class="store-name">App Store</span>
+              </a>
+              <a class="store-btn" href="#" aria-label="Descargar en Google Play (placeholder)">
+                <span class="store-kicker">Consíguela en</span>
+                <span class="store-name">Google Play</span>
+              </a>
+            </div>
+          </div>
+          <div class="cta-media" aria-hidden="true">
+            <div class="cta-carousel" data-cta-carousel>
+              <div class="cta-carousel-track" data-cta-carousel-track>
+                <img
+                  class="cta-slide is-active"
+                  src="img/pexels-readymade-3850228.jpg"
+                  width="420"
+                  height="520"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+                <img
+                  class="cta-slide"
+                  src="img/pexels-n-voitkevich-8939309.jpg"
+                  width="420"
+                  height="520"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+                <img
+                  class="cta-slide"
+                  src="img/pexels-gustavo-fring-5622214.jpg"
+                  width="420"
+                  height="520"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <img src="./assets/logo.svg" width="28" height="28" alt="" />
+          <div>
+            <strong>NutriDiego</strong>
+            <p class="muted">Nutrición y recetas saludables.</p>
+            <p class="muted">Fotos: Unsplash (ver créditos en <code>img/README.md</code>).</p>
+          </div>
+        </div>
+
+        <div class="footer-links" aria-label="Enlaces">
+          <a href="#faq">FAQ</a>
+          <a href="#planes">Planes</a>
+          <a href="#" aria-label="Política de privacidad (placeholder)">Privacidad</a>
+          <a href="#" aria-label="Términos (placeholder)">Términos</a>
+          <a href="#" aria-label="Contacto (placeholder)">Contacto</a>
+        </div>
+
+        <div class="footer-social" aria-label="Redes sociales (placeholder)">
+          <a class="social" href="#" aria-label="Instagram (placeholder)">
+            <img src="./assets/icon-instagram.svg" width="20" height="20" alt="" />
+          </a>
+          <a class="social" href="#" aria-label="X (placeholder)">
+            <img src="./assets/icon-x.svg" width="20" height="20" alt="" />
+          </a>
+          <a class="social" href="#" aria-label="TikTok (placeholder)">
+            <img src="./assets/icon-tiktok.svg" width="20" height="20" alt="" />
+          </a>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p class="muted">© <span id="year"></span> NutriDiego. Todos los derechos reservados.</p>
+      </div>
+    </footer>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>

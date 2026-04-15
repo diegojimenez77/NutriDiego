@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1040" viewBox="0 0 1280 1040" role="img" aria-label="Ilustración saludable">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#dff4e6"/>
+      <stop offset="1" stop-color="#ffffff"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#2aa956"/>
+      <stop offset="1" stop-color="#1f7a3f"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f26b1d"/>
+      <stop offset="1" stop-color="#dd5a12"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#102c1c" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="1280" height="1040" rx="56" fill="url(#bg)"/>
+
+  <g opacity="0.75">
+    <circle cx="950" cy="210" r="120" fill="#f26b1d" opacity="0.12"/>
+    <circle cx="310" cy="250" r="160" fill="#1f7a3f" opacity="0.10"/>
+    <circle cx="980" cy="760" r="210" fill="#1f7a3f" opacity="0.08"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <circle cx="520" cy="620" r="260" fill="#ffffff"/>
+    <circle cx="520" cy="620" r="240" fill="#f4fbf6"/>
+    <circle cx="520" cy="620" r="218" fill="#ffffff"/>
+  </g>
+
+  <g>
+    <path d="M400 650c32-52 88-82 146-82 38 0 78 12 108 36-22 74-92 128-172 128-38 0-62-10-82-30 0-18 0-34 0-52z" fill="url(#leaf)" opacity="0.95"/>
+    <path d="M610 565c54 10 102 48 128 100-16 32-52 62-94 78-32-20-56-50-66-86 10-36 20-64 32-92z" fill="url(#leaf)" opacity="0.78"/>
+
+    <circle cx="440" cy="600" r="34" fill="url(#accent)" opacity="0.92"/>
+    <circle cx="470" cy="680" r="22" fill="#2aa956" opacity="0.88"/>
+    <circle cx="560" cy="700" r="28" fill="#f26b1d" opacity="0.70"/>
+    <circle cx="600" cy="610" r="18" fill="#2aa956" opacity="0.75"/>
+  </g>
+
+  <g opacity="0.90">
+    <path d="M770 460c72-90 170-98 230-40 62 60 44 166-52 246-94 78-232 98-330 70 64-34 110-72 152-128z" fill="url(#leaf)" opacity="0.22"/>
+    <path d="M840 520c58-70 132-76 178-30 46 46 30 122-42 176-70 54-176 74-256 58 52-26 86-56 120-104z" fill="url(#leaf)" opacity="0.20"/>
+  </g>
+</svg>

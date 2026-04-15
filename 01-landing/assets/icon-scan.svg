@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Escáner">
+  <rect x="12" y="12" width="40" height="40" rx="14" fill="#ffffff" stroke="rgba(16,44,28,0.14)" stroke-width="2"/>
+  <path d="M22 22h6M36 22h6M22 42h6M36 42h6" stroke="#1f7a3f" stroke-width="3" stroke-linecap="round"/>
+  <path d="M24 32h16" stroke="#f26b1d" stroke-width="4" stroke-linecap="round" opacity="0.85"/>
+  <path d="M20 28v8M44 28v8" stroke="rgba(18,32,22,0.35)" stroke-width="3" stroke-linecap="round"/>
+</svg>

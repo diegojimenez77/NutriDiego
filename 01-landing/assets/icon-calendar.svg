@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Calendario">
+  <rect x="10" y="14" width="44" height="40" rx="12" fill="#dff4e6" stroke="rgba(31,122,63,0.28)" stroke-width="2"/>
+  <rect x="10" y="22" width="44" height="10" rx="8" fill="#1f7a3f" opacity="0.9"/>
+  <rect x="18" y="10" width="8" height="12" rx="4" fill="#122016" opacity="0.85"/>
+  <rect x="38" y="10" width="8" height="12" rx="4" fill="#122016" opacity="0.85"/>
+  <g fill="#1f7a3f" opacity="0.85">
+    <circle cx="22" cy="38" r="3"/>
+    <circle cx="32" cy="38" r="3"/>
+    <circle cx="42" cy="38" r="3"/>
+    <circle cx="22" cy="46" r="3"/>
+    <circle cx="32" cy="46" r="3"/>
+    <circle cx="42" cy="46" r="3"/>
+  </g>
+</svg>
